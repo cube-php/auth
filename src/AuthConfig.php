@@ -35,4 +35,34 @@ readonly class AuthConfig
      * @var string Cookie hash key
      */
     public const COOKIE_HASH_KEY = 'cookie_hash_key';
+
+    /**
+     * @var string Cookie secure flag
+     */
+    public const COOKIE_SECURE = 'cookie_secure';
+
+    /**
+     * @var string Cookie same-site policy
+     */
+    public const COOKIE_SAMESITE = 'cookie_samesite';
+
+    /**
+     * @var string Cookie domain
+     */
+    public const COOKIE_DOMAIN = 'cookie_domain';
+
+    /**
+     * @var string JWT token lifetime in seconds
+     */
+    public const JWT_TTL = 'jwt_ttl';
+
+    /**
+     * @var string JWT issuer
+     */
+    public const JWT_ISSUER = 'jwt_issuer';
+
+    /**
+     * @var string JWT audience
+     */
+    public const JWT_AUDIENCE = 'jwt_audience';
 }

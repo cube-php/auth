@@ -2,7 +2,7 @@
   "name": "cube-php/auth",
   "description": "PHP Cube Authentication Package",
   "type": "package",
-  "version": "0.2.1",
+  "version": "0.2.4",
   "license": "MIT",
   "autoload": {
     "psr-4": {
@@ -17,7 +17,23 @@
   ],
   "require": {
     "firebase/php-jwt": "^7.0",
-    "cube-php/core": "^0.2.1"
+    "cube-php/core": "^0.2.4"
+  },
+  "require-dev": {
+    "pestphp/pest": "^5.1"
+  },
+  "scripts": {
+    "test": "pest"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Cube\\Packages\\Auth\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
   },
   "extra": {
     "commands": [

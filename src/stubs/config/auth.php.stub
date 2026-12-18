@@ -12,6 +12,12 @@ return array(
 
     AuthConfig::COOKIE_EXPIRY => 30,
 
+    AuthConfig::COOKIE_SECURE => env('app_env') === 'production',
+
+    AuthConfig::COOKIE_SAMESITE => 'Lax',
+
+    AuthConfig::COOKIE_DOMAIN => '',
+
     AuthConfig::COMBINATION => array(
         'secret_key' => 'password',
         'fields' => array(
@@ -24,6 +30,12 @@ return array(
         'alg' => env('jwt_alg'),
         'key' => env('jwt_key')
     ),
+
+    AuthConfig::JWT_TTL => 3600,
+
+    AuthConfig::JWT_ISSUER => env('app_url'),
+
+    AuthConfig::JWT_AUDIENCE => env('app_url'),
 
     AuthConfig::COOKIE_HASH_KEY => env('auth_cookie_hash_key'),
 );
